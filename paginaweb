@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lionel Messi - El Mejor de la Historia</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Lionel Messi</h1>
+        <p>El genio rosarino que conquistó el fútbol mundial</p>
+    </header>
+
+    <nav>
+        <a href="#biografia">Biografía</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="#logros">Palmarés</a>
+        <a href="#promociones">Dato Histórico</a>
+    </nav>
+
+    <main>
+        <section id="biografia" class="bienvenida">
+            <h2>La Leyenda del 10</h2>
+            <p>Nacido en Rosario, Argentina, el 24 de junio de 1987, Lionel Andrés Messi cambió para siempre la historia del deporte con su visión de juego, regate imparable y capacidad goleadora sin precedentes.</p>
+            <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=1000" alt="Fútbol y estadio">
+        </section>
+
+        <section id="trayectoria">
+            <h2>Clubes y Selección</h2>
+            <div class="contenedor">
+                <div class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=500" alt="Estadio Camp Nou">
+                    <h3>FC Barcelona</h3>
+                    <p>Más de dos décadas en el club blaugrana, donde anotó 672 goles y ganó 35 títulos oficiales.</p>
+                </div>
+                <div class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1518605368461-1ee7e3801831?w=500" alt="Selección Argentina">
+                    <h3>Selección Argentina</h3>
+                    <p>Capitán y máximo goleador histórico de la Albiceleste, campeón de América y del Mundo.</p>
+                </div>
+                <div class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=500" alt="Fútbol internacional">
+                    <h3>PSG e Inter Miami</h3>
+                    <p>Conquistó títulos en Francia y revolucionó el fútbol en Estados Unidos llevando la Leagues Cup a Miami.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="logros" class="paquetes">
+            <h2>Títulos y Distinciones</h2>
+            <h3>8 Balones de Oro</h3>
+            <p>El futbolista más galardonado en la historia del premio individual más prestigioso del mundo (2009, 2010, 2011, 2012, 2015, 2019, 2021 y 2023).</p>
+            <h3>Gloria con Argentina</h3>
+            <p>Campeón de la Copa América (2021, 2024), la Finalissima (2022) y la Copa Mundial de la FIFA en Qatar 2022.</p>
+        </section>
+
+        <section id="promociones">
+            <h2>Récord Insuperable</h2>
+            <h3>91 goles en un año natural (2012)</h3>
+            <p>Superó la marca histórica de Gerd Müller tras anotar 79 goles con el FC Barcelona y 12 con la Selección Argentina en 69 partidos.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Sitio Tributo a Lionel Messi. Todos los derechos reservados.</p>
+        <div class="redes">
+            <a href="https://www.instagram.com/leomessi/" target="_blank">Instagram</a>
+            <a href="https://messi.com/" target="_blank">Sitio Oficial</a>
+            <a href="https://www.youtube.com/@LeoMessi" target="_blank">YouTube</a>
+        </div>
+    </footer>
+
+</body>
+</html>
